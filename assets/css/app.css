@@ -1,0 +1,19 @@
+/* App layout */
+#app { min-height: 100vh; }
+#sidebar { width: 260px; background: #f8f9fa; }
+#sidebar .list-group-item.active { background: #0d6efd; color: #fff; }
+
+/* Cards & utilities */
+.card { border-radius: 1rem; }
+.page { animation: fade .2s ease-in; }
+@keyframes fade { from{opacity:.3; transform:translateY(6px);} to{opacity:1; transform:none;} }
+
+/* Accessibility: tôn trọng prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .page { animation: none !important; }
+}
+
+/* Students list */
+.student-card { border: 1px solid #eaeaea; border-radius: .75rem; padding: .75rem; }
+.student-card h6 { margin: 0 0 .25rem 0; font-weight: 600; }
+.student-card small { color: #6c757d; }
